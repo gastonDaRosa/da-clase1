@@ -6,6 +6,7 @@ import org.springframework.web.bind.annotation.RestController;
 import com.example.da_clase1.modelo.Cliente;
 
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 
@@ -18,7 +19,7 @@ public class UsuarioController {
         return new Cliente();
     }
 
-    @GetMapping("/crear")
+    @PostMapping("/crear")
     public Cliente crearCliente(@RequestParam long ci, @RequestParam String nom) {
         return new Cliente(ci, nom);
     }
